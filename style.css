@@ -1,0 +1,62 @@
+/* Seletor de Tag: Aplica a cor de fundo padrão e define margens gerais */
+body {
+    background-color: #c6fcc6;
+    color: #333333;
+    font-size: 16px;
+}
+
+/* Agrupamento de tags ensinado em aula: estiliza múltiplos elementos juntos */
+h1, h2, h3 {
+    color: #2e6f40;
+    text-align: center;
+}
+
+/* Modificação usando fonte do Google Fonts importada no HTML */
+h1 {
+    font-family: "M PLUS U", sans-serif;
+    font-size: 36px;
+    text-transform: uppercase;
+}
+
+/* Outra estilização de texto ensinada em aula aplicada aos parágrafos */
+p {
+    text-align: justify;
+    font-style: normal;
+}
+
+/* Seletor de ID: focado no cabeçalho do topo */
+#topo-pagina {
+    background-color: #ffffff;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    border-style: solid;
+    border-color: #2e6f40;
+    border-width: 2px;
+    padding: 20px;
+}
+
+/* Seletor de Classe: usado para estruturar a seção principal */
+.conteudo-principal {
+    background-color: #ffffff;
+}
+
+/* Aplicando os 3 conceitos do Box Model na seção de conteúdo */
+.conteudo-principal, #coincidencia {
+    background-color: #ffffff;
+    width: 80%; 
+    max-width: 800px;
+    padding: 20px; 
+    margin: 30px auto; 
+    border-style: solid;
+    border-color: #2e6f40;
+    border-width: 2px;
+}
+
+/* Estilização da Lista Não Ordenada (ul) */
+ul.lista-itens {
+    list-style-type: square;
+}
+
+/* Estilização da Lista Ordenada (ol) */
+ol.lista-passos {
+    list-style-type: decimal-leading-zero;
+}
